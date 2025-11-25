@@ -1,0 +1,1 @@
+This site is ready to be published on GitHub Pages. Put index.html at the repo root and the 'assets' folder alongside it.

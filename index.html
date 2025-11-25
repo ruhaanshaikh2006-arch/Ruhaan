@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>I Love You Soo Much Ilma</title>
+  <meta name="description" content="A heartfelt interactive page dedicated to Ilma." />
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="top-wrap">
+        <h1>I Love You Soo Much, Ilma 💖</h1>
+        <p class="subtitle">A little page to tell you how much you mean to me</p>
+      </div>
+      <button id="playBtn" class="heart-btn" aria-pressed="false" title="Send a virtual heart">💗</button>
+    </header>
+
+    <main class="container">
+      <section class="card intro">
+        <h2>For Ilma — with all my heart</h2>
+        <p id="lead">Click "Type My Message" to reveal the message. Click the heart to send virtual hearts. Use "Celebrate" to shower hearts.</p>
+        <div class="controls">
+          <button id="typeBtn" class="btn">Type My Message</button>
+          <button id="confettiBtn" class="btn">Celebrate 🎉</button>
+          <button id="msgBtn" class="btn">Send Message ✉️</button>
+          <button id="downloadBtn" class="btn">Save as PDF</button>
+        </div>
+      </section>
+
+      <section class="card message" id="messageArea" aria-live="polite">
+        <!-- Paragraphs will be typed here -->
+      </section>
+
+      <section class="card gallery">
+        <h3>Sweet Moments</h3>
+        <div class="gallery-grid">
+          <img src="assets/images/ilma_1.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_2.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_3.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_4.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_5.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_6.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_7.jpeg" alt="Ilma image">
+          <img src="assets/images/ilma_8.jpeg" alt="Ilma image">
+        </div>
+        <p class="caption">These are some beautiful moments — replace or add more images as you like.</p>
+      </section>
+
+      <section class="card footer-note">
+        <h3>Always yours</h3>
+        <p class="small">I'm here for you no matter what — with all my love.</p>
+      </section>
+    </main>
+
+
+      <!-- Message modal -->
+      <div id="messageModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-panel" role="document">
+          <button class="modal-close" id="modalClose" aria-label="Close message dialog">&times;</button>
+          <h3 id="modalTitle">Send a message to Ilma</h3>
+          <p class="small">Write a short message and I'll show a little heart burst when sent.</p>
+          <textarea id="modalText" placeholder="Write your message..." rows="6"></textarea>
+          <div class="modal-actions">
+            <button id="modalSend" class="btn">Send Message</button>
+            <button id="modalSaveDraft" class="btn">Save Draft</button>
+          </div>
+          <div id="modalStatus" class="small" aria-live="polite"></div>
+        </div>
+      </div>
+
+    <div id="heartsLayer" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+      <p>Made with love ❤️ — 2025-11-25</p>
+    </footer>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
